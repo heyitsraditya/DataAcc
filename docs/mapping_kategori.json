@@ -1,0 +1,52 @@
+{
+  "dibuat_pada": "2026-12-01T08:22:15",
+  "sumber": "data/interim/event_budaya_bersih.csv",
+  "pra_proses": [
+    "salin nilai asli ke kolom <kolom>_raw",
+    "str.strip()",
+    "str.lower()",
+    "map(kamus)",
+    "fillna('Tidak Diketahui')"
+  ],
+  "mapping": {
+    "jenis_tiket": {
+      "pelajar": "Pelajar",
+      "student": "Pelajar",
+      "reguler": "Reguler",
+      "vip": "VIP"
+    },
+    "asal_pengunjung": {
+      "domestik": "Domestik",
+      "lokal": "Domestik",
+      "mancanegara": "Mancanegara",
+      "turis asing": "Mancanegara",
+      "wna": "Mancanegara"
+    }
+  },
+  "kategori_akhir": {
+    "jenis_tiket": [
+      "Pelajar",
+      "Reguler",
+      "VIP"
+    ],
+    "asal_pengunjung": [
+      "Domestik",
+      "Mancanegara"
+    ]
+  },
+  "nilai_tidak_dikenal": {
+    "label": "Tidak Diketahui",
+    "kebijakan": "Nilai di luar kamus TIDAK dibuang dan TIDAK ditebak. Nilai diberi label 'Tidak Diketahui', nilai aslinya tetap tersimpan di kolom _raw, lalu dilaporkan untuk ditinjau. Jika valid, kamus diperbarui dan pipeline dijalankan ulang.",
+    "ditemukan_pada_data_ini": {
+      "jenis_tiket": [],
+      "asal_pengunjung": []
+    }
+  },
+  "alasan_keputusan": {
+    "student -> Pelajar": "Sinonim bahasa Inggris untuk pelajar/mahasiswa.",
+    "REGULER/Reguler/reguler -> Reguler": "Hanya beda huruf kapital.",
+    "'vip ' -> VIP": "Spasi di ujung teks; diselesaikan oleh strip().",
+    "lokal -> Domestik": "Wisatawan lokal Bali adalah WNI; untuk segmentasi domestik vs mancanegara termasuk Domestik.",
+    "WNA / Turis Asing -> Mancanegara": "WNA = Warga Negara Asing; istilah resmi statistik pariwisata adalah wisatawan mancanegara (wisman)."
+  }
+}
