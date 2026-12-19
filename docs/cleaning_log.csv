@@ -1,0 +1,11 @@
+no,langkah,kolom,tindakan,baris_terdampak,alasan
+1,3.1 strip,nama_destinasi,hapus spasi di awal/akhir teks,12,satu destinasi terpecah menjadi dua nama
+2,3.2 tipe,"wisman, wisnus, tahun, kode_*",ubah teks menjadi bilangan bulat,352,agar bisa dihitung dan diurutkan
+3,3.2 tipe,"periode -> nama_bulan, bulan",nama bulan Indonesia dipetakan ke angka 1-12,352,kunci penggabungan dengan cuaca bulanan
+4,3.3 konstan,"kode_propinsi, nama_propinsi","kolom dibuang (nilai: kode_propinsi=35, nama_propinsi=JAWA TIMUR)",352,"nilai tunggal, tidak informatif"
+5,3.4 duplikat,"nama_destinasi, tahun, bulan","diperiksa, tidak ada duplikat",0,kunci harus unik
+6,3.4 nol,"wisman, wisnus","dipertahankan (wisman nol 124, wisnus nol 7)",131,"nol = tidak ada kunjungan, bukan data hilang"
+7,3.5 kualitas,diduga_salinan,kolom penanda ditambahkan (nilai tidak diubah),48,bulan yang angkanya identik dengan bulan lain di >= 14 destinasi
+8,3.6 pencilan,pencilan_iqr,"kolom penanda (aturan IQR per destinasi), data dipertahankan",20,"pencilan bisa jadi lonjakan nyata (libur, acara), jadi tidak dihapus"
+9,4.1 cuaca,sunshine_duration,detik diubah menjadi jam (dibagi 3600),365,satuan seragam dengan variabel lain
+10,4.2 cuaca,semua,"validasi: 365 hari berurutan, tanpa kosong, suhu min<=mean<=max, curah/jam >= 0",0,pastikan data cuaca layak dipakai

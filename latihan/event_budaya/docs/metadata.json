@@ -1,0 +1,38 @@
+{
+  "judul": "Dataset Event Budaya Bali Hasil Praktikum BIFP-243",
+  "deskripsi": "Dataset tiket event budaya di Bali (150 transaksi, fiktif) hasil pembersihan (Pertemuan 8) dan transformasi (Pertemuan 9) pada praktikum Akuisisi dan Manajemen Data.",
+  "versi": "1.0.1",
+  "penanggung_jawab": {
+    "nama": "I Gede Raditya Ananda Putra",
+    "nim": "2501010024",
+    "kontak": "github.com/heyitsraditya"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "event_budaya_bersih.csv - lampiran tugas Latihan Transformasi Data (data contoh fiktif dari dosen)",
+      "url": "https://elsa.instiki.ac.id/mod/assign/view.php?id=184829",
+      "metode": "unduh lampiran dari LMS Elsa pada 26 November 2026, lalu diproses di Pertemuan 8-9",
+      "lisensi": "tidak dinyatakan oleh dosen; dipakai untuk keperluan pembelajaran"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-03-01",
+    "selesai": "2026-08-26"
+  },
+  "jumlah_record": 150,
+  "jumlah_kolom": 38,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung pada seluruh kolom",
+  "batasan_penggunaan": "Hanya mencakup Maret-Agustus 2026 sehingga tidak dapat dipakai untuk menyimpulkan pola musiman tahunan; harga_satuan tidak konsisten dengan jenis_tiket sehingga analisis harga per jenis tiket perlu konfirmasi ke pemilik data.",
+  "waktu_pembuatan": "2026-12-10T10:46:52",
+  "berkas": "data/processed/dataset_event_budaya_v1.0.1.csv",
+  "checksum_sha256": "fc2f7e01d5b54f9c62558db346f8a3790385c07fbcbdc8c6d6a8528f9f143a1f",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "riwayat_transformasi": "docs/catatan_transformasi.json",
+  "cara_sitasi": "Putra, I G. R. A. (2026). Dataset Event Budaya Bali Praktikum BIFP-243, versi 1.0.1. INSTIKI."
+}

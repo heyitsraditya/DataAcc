@@ -1,52 +1,42 @@
 {
-  "dibuat_pada": "2026-12-01T08:22:15",
-  "sumber": "data/interim/event_budaya_bersih.csv",
-  "pra_proses": [
-    "salin nilai asli ke kolom <kolom>_raw",
-    "str.strip()",
-    "str.lower()",
-    "map(kamus)",
-    "fillna('Tidak Diketahui')"
-  ],
-  "mapping": {
-    "jenis_tiket": {
-      "pelajar": "Pelajar",
-      "student": "Pelajar",
-      "reguler": "Reguler",
-      "vip": "VIP"
-    },
-    "asal_pengunjung": {
-      "domestik": "Domestik",
-      "lokal": "Domestik",
-      "mancanegara": "Mancanegara",
-      "turis asing": "Mancanegara",
-      "wna": "Mancanegara"
+  "jenis_wisata": {
+    "kolom_sumber": "nama_destinasi",
+    "dasar": "klasifikasi manual berdasarkan nama destinasi (museum, makam/ziarah, situs sejarah, rekreasi, ruang publik, tur kota)",
+    "mapping": {
+      "ALUN ALUN SURABAYA BALAI PEMUDA": "Ruang publik",
+      "ARCA DJOKO DOLOG": "Situs sejarah",
+      "JAMBOREE PLAYLAND": "Rekreasi",
+      "MAKAM SAWUNGGALING": "Ziarah",
+      "MAKAM SUNAN BUNGKUL": "Ziarah",
+      "MUSEUM DR SOETOMO & GNI": "Museum",
+      "MUSEUM HOS TJOKROAMINOTO": "Museum",
+      "MUSEUM OLAHRAGA": "Museum",
+      "MUSEUM PENDIDIKAN": "Museum",
+      "MUSEUM SURABAYA": "Museum",
+      "MUSEUM TUGU PAHLAWAN": "Museum",
+      "MUSEUM WRSUPRATMAN": "Museum",
+      "RUMAH LAHIR BUNG KARNO": "Situs sejarah",
+      "SURABAYA SIGHTSEEING AND CITY TOUR (SSCT)": "Tur kota",
+      "TAMAN HIBURAN PANTAI KENJERAN": "Rekreasi",
+      "WISATA PERAHU KALIMAS": "Rekreasi"
     }
   },
-  "kategori_akhir": {
-    "jenis_tiket": [
-      "Pelajar",
-      "Reguler",
-      "VIP"
-    ],
-    "asal_pengunjung": [
-      "Domestik",
-      "Mancanegara"
-    ]
-  },
-  "nilai_tidak_dikenal": {
-    "label": "Tidak Diketahui",
-    "kebijakan": "Nilai di luar kamus TIDAK dibuang dan TIDAK ditebak. Nilai diberi label 'Tidak Diketahui', nilai aslinya tetap tersimpan di kolom _raw, lalu dilaporkan untuk ditinjau. Jika valid, kamus diperbarui dan pipeline dijalankan ulang.",
-    "ditemukan_pada_data_ini": {
-      "jenis_tiket": [],
-      "asal_pengunjung": []
+  "musim": {
+    "kolom_sumber": "bulan",
+    "dasar": "pola umum Jawa Timur: hujan Nov-Apr, kemarau Mei-Okt; diuji dengan curah hujan Open-Meteo 2025",
+    "mapping": {
+      "1": "Hujan",
+      "2": "Hujan",
+      "3": "Hujan",
+      "4": "Hujan",
+      "5": "Kemarau",
+      "6": "Kemarau",
+      "7": "Kemarau",
+      "8": "Kemarau",
+      "9": "Kemarau",
+      "10": "Kemarau",
+      "11": "Hujan",
+      "12": "Hujan"
     }
-  },
-  "alasan_keputusan": {
-    "student -> Pelajar": "Sinonim bahasa Inggris untuk pelajar/mahasiswa.",
-    "REGULER/Reguler/reguler -> Reguler": "Hanya beda huruf kapital.",
-    "'vip ' -> VIP": "Spasi di ujung teks; diselesaikan oleh strip().",
-    "lokal -> Domestik": "Wisatawan lokal Bali adalah WNI; untuk segmentasi domestik vs mancanegara termasuk Domestik.",
-    "WNA / Turis Asing -> Mancanegara": "WNA = Warga Negara Asing; istilah resmi statistik pariwisata adalah wisatawan mancanegara (wisman)."
   }
 }

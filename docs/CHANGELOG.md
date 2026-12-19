@@ -1,27 +1,26 @@
-# CHANGELOG Dataset Event Budaya
+# CHANGELOG Dataset Kunjungan Wisata Surabaya
 
 Format mengikuti Keep a Changelog; versi mengikuti Semantic Versioning (MAJOR.MINOR.PATCH).
 
-## [1.0.1] - 2026-12-10
+## [1.0.1] - 2026-12-19
 ### Diperbaiki
-- Nilai kolom `pendapatan_per_menit` dibulatkan ke rupiah utuh (sebelumnya 2 desimal) atas permintaan pengelola event.
-- Struktur kolom tidak berubah (PATCH).
+- Kolom hasil scaling (`*_minmax`, `*_zscore`) dibulatkan dari 6 ke 4 desimal (730 nilai berubah) agar berkas lebih ringkas.
+- Struktur kolom tidak berubah (PATCH). Parameter scaling di `docs/scaler_params.json` tetap sama.
 
-## [1.0.0] - 2026-12-10
+## [1.0.0] - 2026-12-19
 ### Ditambahkan
-- Rilis awal: 150 record, 38 kolom, periode 2026-03-01 s.d. 2026-08-26.
-- 28 kolom turunan hasil transformasi Pertemuan 9 (lihat docs/catatan_transformasi.json).
-- Data dictionary, metadata, dan peta nama kolom.
+- Rilis awal: 192 record, 34 kolom, periode Januari-Desember 2025, 16 destinasi.
+- Fitur turunan Modul 09 (lihat `docs/catatan_transformasi.json`) dan mapping kategori (`docs/mapping_kategori.json`).
+- Data dictionary, metadata, dan cleaning log.
 
 ### Catatan
-- `asal_pengunjung` dan `jenis_tiket` dinormalisasi lewat mapping eksplisit; nilai asli disimpan di kolom `_raw`.
-- `hari_sejak_transaksi_sebelumnya` kosong pada transaksi pertama tiap event (5 baris), bukan data hilang.
-- `hari_nyepi` dan `libur_nasional` selalu False pada cakupan data ini.
-- `harga_satuan` tidak konsisten dengan `jenis_tiket`; data tidak diubah dan perlu konfirmasi ke pemilik data.
+- `diduga_salinan` menandai 32 baris pada 2025 (Juli dan November) yang angkanya identik dengan bulan lain; nilai tidak diubah.
+- `pertumbuhan_mom_pct` kosong pada 17 baris (Januari dan bulan sebelumnya 0); kosong ini disengaja.
+- Lisensi sumber data.go.id tidak dicantumkan penerbit; pemakaian dibatasi akademik non-komersial.
 
 ## [Belum Dirilis]
 ### Skenario MINOR (1.0.1 -> 1.1.0)
-- Penambahan data tiket September-Oktober 2026 (record bertambah) atau kolom baru seperti `bulan_tahun`; kompatibel dengan pengguna lama.
+- Menambah data Januari-Oktober 2026 (baris bertambah) atau kolom baru; kompatibel dengan pengguna lama.
 
 ### Skenario MAJOR (1.1.0 -> 2.0.0)
-- Kolom `tanggal_event` dihapus dan `tanggal` diganti nama menjadi `tgl_event`; tidak kompatibel dengan kode pengguna lama.
+- `wisnus` dan `wisman` diganti nama menjadi `n_wisnus` dan `n_wisman`; tidak kompatibel dengan kode pengguna lama.

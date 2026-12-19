@@ -1,0 +1,242 @@
+[
+  {
+    "_id": "cuaca-2025-01",
+    "tahun": 2025,
+    "bulan": 1,
+    "nama_bulan": "Januari",
+    "musim": "Hujan",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 26.65,
+      "maks": 31.9,
+      "min": 23.6
+    },
+    "hujan": {
+      "curah_mm": 378.2,
+      "jam": 387.0,
+      "hari": 31
+    },
+    "sinar_matahari_jam": 236.67,
+    "angin_maks_kmh": 24.8
+  },
+  {
+    "_id": "cuaca-2025-02",
+    "tahun": 2025,
+    "bulan": 2,
+    "nama_bulan": "Februari",
+    "musim": "Hujan",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 26.91,
+      "maks": 32.8,
+      "min": 23.2
+    },
+    "hujan": {
+      "curah_mm": 276.8,
+      "jam": 290.0,
+      "hari": 27
+    },
+    "sinar_matahari_jam": 279.58,
+    "angin_maks_kmh": 22.9
+  },
+  {
+    "_id": "cuaca-2025-03",
+    "tahun": 2025,
+    "bulan": 3,
+    "nama_bulan": "Maret",
+    "musim": "Hujan",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 27.46,
+      "maks": 32.8,
+      "min": 23.9
+    },
+    "hujan": {
+      "curah_mm": 263.0,
+      "jam": 281.0,
+      "hari": 25
+    },
+    "sinar_matahari_jam": 288.28,
+    "angin_maks_kmh": 21.4
+  },
+  {
+    "_id": "cuaca-2025-04",
+    "tahun": 2025,
+    "bulan": 4,
+    "nama_bulan": "April",
+    "musim": "Hujan",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 27.75,
+      "maks": 33.1,
+      "min": 23.8
+    },
+    "hujan": {
+      "curah_mm": 123.3,
+      "jam": 201.0,
+      "hari": 23
+    },
+    "sinar_matahari_jam": 299.84,
+    "angin_maks_kmh": 17.3
+  },
+  {
+    "_id": "cuaca-2025-05",
+    "tahun": 2025,
+    "bulan": 5,
+    "nama_bulan": "Mei",
+    "musim": "Kemarau",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 27.73,
+      "maks": 33.1,
+      "min": 23.7
+    },
+    "hujan": {
+      "curah_mm": 274.2,
+      "jam": 292.0,
+      "hari": 23
+    },
+    "sinar_matahari_jam": 287.14,
+    "angin_maks_kmh": 19.1
+  },
+  {
+    "_id": "cuaca-2025-06",
+    "tahun": 2025,
+    "bulan": 6,
+    "nama_bulan": "Juni",
+    "musim": "Kemarau",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 28.12,
+      "maks": 32.3,
+      "min": 23.8
+    },
+    "hujan": {
+      "curah_mm": 74.1,
+      "jam": 139.0,
+      "hari": 14
+    },
+    "sinar_matahari_jam": 303.01,
+    "angin_maks_kmh": 18.6
+  },
+  {
+    "_id": "cuaca-2025-07",
+    "tahun": 2025,
+    "bulan": 7,
+    "nama_bulan": "Juli",
+    "musim": "Kemarau",
+    "diduga_salinan": true,
+    "suhu_c": {
+      "rata2": 28.02,
+      "maks": 32.7,
+      "min": 22.2
+    },
+    "hujan": {
+      "curah_mm": 10.6,
+      "jam": 40.0,
+      "hari": 4
+    },
+    "sinar_matahari_jam": 334.62,
+    "angin_maks_kmh": 20.7
+  },
+  {
+    "_id": "cuaca-2025-08",
+    "tahun": 2025,
+    "bulan": 8,
+    "nama_bulan": "Agustus",
+    "musim": "Kemarau",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 28.19,
+      "maks": 32.7,
+      "min": 23.0
+    },
+    "hujan": {
+      "curah_mm": 34.2,
+      "jam": 69.0,
+      "hari": 4
+    },
+    "sinar_matahari_jam": 337.87,
+    "angin_maks_kmh": 20.3
+  },
+  {
+    "_id": "cuaca-2025-09",
+    "tahun": 2025,
+    "bulan": 9,
+    "nama_bulan": "September",
+    "musim": "Kemarau",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 29.18,
+      "maks": 35.2,
+      "min": 23.9
+    },
+    "hujan": {
+      "curah_mm": 25.4,
+      "jam": 60.0,
+      "hari": 7
+    },
+    "sinar_matahari_jam": 332.46,
+    "angin_maks_kmh": 22.7
+  },
+  {
+    "_id": "cuaca-2025-10",
+    "tahun": 2025,
+    "bulan": 10,
+    "nama_bulan": "Oktober",
+    "musim": "Kemarau",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 29.15,
+      "maks": 35.3,
+      "min": 24.1
+    },
+    "hujan": {
+      "curah_mm": 119.5,
+      "jam": 156.0,
+      "hari": 13
+    },
+    "sinar_matahari_jam": 333.54,
+    "angin_maks_kmh": 20.3
+  },
+  {
+    "_id": "cuaca-2025-11",
+    "tahun": 2025,
+    "bulan": 11,
+    "nama_bulan": "November",
+    "musim": "Hujan",
+    "diduga_salinan": true,
+    "suhu_c": {
+      "rata2": 27.35,
+      "maks": 32.9,
+      "min": 23.7
+    },
+    "hujan": {
+      "curah_mm": 382.9,
+      "jam": 328.0,
+      "hari": 28
+    },
+    "sinar_matahari_jam": 251.15,
+    "angin_maks_kmh": 14.5
+  },
+  {
+    "_id": "cuaca-2025-12",
+    "tahun": 2025,
+    "bulan": 12,
+    "nama_bulan": "Desember",
+    "musim": "Hujan",
+    "diduga_salinan": false,
+    "suhu_c": {
+      "rata2": 27.65,
+      "maks": 33.5,
+      "min": 23.6
+    },
+    "hujan": {
+      "curah_mm": 258.2,
+      "jam": 267.0,
+      "hari": 26
+    },
+    "sinar_matahari_jam": 298.3,
+    "angin_maks_kmh": 14.1
+  }
+]

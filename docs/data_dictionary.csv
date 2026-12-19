@@ -1,39 +1,35 @@
 nama_kolom,tipe_data,satuan,definisi,rentang_nilai,contoh_nilai,n_missing,pct_missing,n_unik,wajib_isi,sumber_kolom
-id_tiket,str,-,Identitas unik setiap tiket/transaksi (format TK + nomor),"TK1078, TK1117, TK1047, TK1002, TK1102 ...",TK1078,0,0.0,150,True,mentah
-tanggal_event,str,teks,"Tanggal event apa adanya dari sumber; format campuran YYYY-MM-DD dan DD/MM/YYYY, disimpan untuk penelusuran (versi terparsing ada di kolom tanggal)","01/03/2026, 2026-03-01, 2026-03-03, 05/03/2026, 2026-03-07 ...",01/03/2026,0,0.0,124,True,mentah
-nama_event,str,-,Nama event budaya yang dikunjungi (5 event di Bali),"Sanur Village Festival, Festival Seni Badung, Ubud Writers Festival, Pesta Kesenian Bali, Festival Layang-Layang",Sanur Village Festival,0,0.0,5,True,mentah
-kabupaten,str,-,"Kabupaten/kota lokasi event (Badung, Denpasar, Gianyar)","Denpasar, Badung, Gianyar",Denpasar,0,0.0,3,True,mentah
-jenis_tiket,str,-,"Jenis tiket setelah normalisasi: Pelajar, Reguler, atau VIP (mapping di docs/mapping_kategori.json)","Reguler, Pelajar, VIP",Reguler,0,0.0,3,True,turunan
-asal_pengunjung,str,-,Asal pengunjung setelah normalisasi: Domestik atau Mancanegara (mapping di docs/mapping_kategori.json),"Mancanegara, Domestik",Mancanegara,0,0.0,2,True,turunan
-jumlah_tiket,int64,tiket,Jumlah tiket yang dibeli pada satu transaksi (1-8),1 - 8,4,0,0.0,8,True,mentah
-harga_satuan,int64,IDR/tiket,Harga per tiket pada transaksi; tidak konsisten dengan jenis_tiket (lihat temuan kualitas data),50000 - 250000,50000,0,0.0,4,True,mentah
-durasi_menit,int64,menit,Lama pertunjukan atau kegiatan yang diikuti pengunjung,50 - 237,206,0,0.0,105,True,mentah
-komentar,str,-,"Komentar bebas pengunjung apa adanya (masih memuat tanda baca, emotikon, dan spasi tepi)","Sound system kurang jelas :(, Tempat duduk penuh, panas sekali..., Pertunjukannya KEREN!!! wajib nonton lagi.,  antrean panjang, tapi tarian Legong memukau , Harga tiket pelajar sangat membantu.",Sound system kurang jelas :(,0,0.0,5,True,mentah
-jenis_tiket_raw,str,-,"Nilai jenis tiket sebelum normalisasi, disimpan untuk penelusuran","REGULER, Pelajar, Reguler, vip , reguler ...",REGULER,0,0.0,8,True,mentah
-asal_pengunjung_raw,str,-,"Nilai asal pengunjung sebelum normalisasi, disimpan untuk penelusuran","Turis Asing, lokal, domestik , WNA, Domestik ...",Turis Asing,0,0.0,6,True,mentah
-tanggal,datetime64[us],tanggal,Tanggal event hasil parsing ke tipe tanggal (YYYY-MM-DD); format garis miring dibaca DD/MM/YYYY,2026-03-01 - 2026-08-26,2026-03-01,0,0.0,100,True,turunan
-tahun,int64,tahun,Tahun dari kolom tanggal,2026 - 2026,2026,0,0.0,1,True,turunan
-bulan,int64,bulan (1-12),Nomor bulan dari kolom tanggal,3 - 8,3,0,0.0,6,True,turunan
-nama_bulan,str,-,Nama bulan dalam bahasa Indonesia dari kolom tanggal,"Maret, April, Mei, Juni, Juli ...",Maret,0,0.0,6,True,turunan
-kuartal,int64,kuartal (1-4),Kuartal dari kolom tanggal,1 - 3,1,0,0.0,3,True,turunan
-nama_hari,str,-,Nama hari dalam bahasa Indonesia dari kolom tanggal,"Minggu, Selasa, Kamis, Sabtu, Rabu ...",Minggu,0,0.0,7,True,turunan
-minggu_ke,int64,minggu ISO (1-53),Nomor minggu ISO dari kolom tanggal,9 - 35,9,0,0.0,27,True,turunan
-akhir_pekan,bool,boolean,True bila tanggal event jatuh pada Sabtu atau Minggu,"False, True",True,0,0.0,2,True,turunan
-high_season,bool,boolean,"True bila bulan Juli atau Agustus (atau Desember), yaitu musim ramai wisata Bali","False, True",False,0,0.0,2,True,turunan
-periode_galungan,bool,boolean,True bila tanggal event berada pada periode Galungan s.d. Kuningan 2026 (17-27 Juni),"False, True",False,0,0.0,2,True,turunan
-hari_nyepi,bool,boolean,True bila tanggal event bertepatan dengan Hari Raya Nyepi; selalu False pada data ini karena tidak ada transaksi pada hari Nyepi,False,False,0,0.0,1,True,turunan
-libur_nasional,bool,boolean,True bila tanggal event termasuk libur nasional pada daftar Pertemuan 9; selalu False pada data ini,False,False,0,0.0,1,True,turunan
-komentar_bersih,str,-,"Komentar setelah huruf kecil, tanda baca dan emotikon dibuang, spasi dirapikan","sound system kurang jelas, tempat duduk penuh panas sekali, pertunjukannya keren wajib nonton lagi, antrean panjang tapi tarian legong memukau, harga tiket pelajar sangat membantu",sound system kurang jelas,0,0.0,5,True,turunan
-komentar_token,str,-,komentar_bersih tanpa stopword bahasa Indonesia (kata yang membalik makna seperti 'kurang' dipertahankan),"sound system kurang jelas, tempat duduk penuh panas, pertunjukannya keren wajib nonton lagi, antrean panjang tapi tarian legong memukau, harga tiket pelajar membantu",sound system kurang jelas,0,0.0,5,True,turunan
-jumlah_kata,int64,kata,Jumlah kata pada komentar_token,4 - 6,4,0,0.0,3,True,turunan
-total_pendapatan,int64,IDR,Pendapatan tiket pada transaksi = jumlah_tiket x harga_satuan,50000 - 2000000,200000,0,0.0,24,True,turunan
-pendapatan_per_menit,float64,IDR/menit,"total_pendapatan dibagi durasi_menit, dibulatkan ke rupiah utuh sejak v1.0.1; ukuran efisiensi slot acara",213.0 - 38462.0,971.0,0,0.0,140,True,turunan
-segmen_durasi,str,-,"Kelompok lama acara: Singkat (<=60 menit), Sedang (61-120), Panjang (121-180), Sangat panjang (>180)","Sangat panjang, Panjang, Sedang, Singkat",Sangat panjang,0,0.0,4,True,turunan
-segmen_harga,str,-,"Kelompok harga tiket: Ekonomis (Rp50.000), Menengah (Rp75.000-150.000), Premium (Rp250.000)","Ekonomis, Menengah, Premium",Ekonomis,0,0.0,3,True,turunan
-ukuran_grup,str,-,"Kelompok ukuran pembelian: Individu (1 tiket), Pasangan (2), Kelompok kecil (3-5), Rombongan (6-8)","Kelompok kecil, Rombongan, Pasangan, Individu",Kelompok kecil,0,0.0,4,True,turunan
-komentar_negatif,bool,boolean,"True bila komentar memuat keluhan (sound system, tempat duduk/panas, antrean). Komentar campuran 'antrean panjang, tapi tarian Legong memukau' ikut True karena mengukur keluhan operasional, bukan sentimen keseluruhan","False, True",True,0,0.0,2,True,turunan
-tiket_30_hari,int64,tiket,"Total tiket pada event yang sama dalam 30 hari terakhir (termasuk transaksi ini), dihitung setelah data diurutkan menurut tanggal; sinyal momentum penjualan",3 - 51,4,0,0.0,42,True,turunan
-hari_sejak_transaksi_sebelumnya,float64,hari,Selisih hari dengan transaksi sebelumnya pada event yang sama; kosong pada transaksi pertama tiap event (bukan data hilang),0.0 - 27.0,2.0,5,3.33,25,False,turunan
-is_mancanegara,int64,0/1,"1 bila asal_pengunjung = Mancanegara, 0 bila Domestik (encoding biner untuk model)",0 - 1,1,0,0.0,2,True,turunan
-total_pendapatan_minmax,float64,skala 0-1,"total_pendapatan diskalakan min-max (min 50000, max 2000000)",0.0 - 1.0,0.0769230769230769,0,0.0,24,True,turunan
-total_pendapatan_zscore,float64,simpangan baku,"Z-score total_pendapatan (mean 545166.67, std 461120.03, ddof=1)",-1.0738346479162233 - 3.1549992062136365,-0.7485397360600802,0,0.0,24,True,turunan
+tahun,int,tahun,Tahun data; seluruh baris bernilai 2025 (satu-satunya tahun lengkap 12 bulan),2025 s.d. 2025,2025,0,0.0,1,True,mentah
+bulan,int,bulan (1-12),Nomor bulan; hasil pemetaan dari nama bulan pada data sumber,1 s.d. 12,1,0,0.0,12,True,mentah
+nama_bulan,str,-,Nama bulan berbahasa Indonesia sesuai data sumber,"Januari, Februari, Maret, April, Mei ...",Januari,0,0.0,12,True,mentah
+kuartal,int,kuartal (1-4),Triwulan kalender: (bulan - 1) // 3 + 1,1 s.d. 4,1,0,0.0,4,True,turunan
+hari_dalam_bulan,int,hari,Jumlah hari pada bulan tersebut menurut kalender 2025,28 s.d. 31,31,0,0.0,3,True,turunan
+kode_kota,int,-,Kode Kemendagri Kota Surabaya (3578),3578 s.d. 3578,3578,0,0.0,1,True,mentah
+nama_kota,str,-,Nama kota pada data sumber (KOTA SURABAYA),KOTA SURABAYA,KOTA SURABAYA,0,0.0,1,True,mentah
+nama_destinasi,str,-,Nama destinasi wisata (16 destinasi); spasi di ujung nama sudah dirapikan di Modul 08,"ALUN ALUN SURABAYA BALAI PEMUDA, ARCA DJOKO DOLOG, JAMBOREE PLAYLAND, MAKAM SAWUNGGALING, MAKAM SUNAN BUNGKUL ...",ALUN ALUN SURABAYA BALAI PEMUDA,0,0.0,16,True,mentah
+jenis_wisata,str,-,"Jenis destinasi hasil mapping eksplisit (Museum, Rekreasi, Ziarah, Situs sejarah, Ruang publik, Tur kota); lihat docs/mapping_kategori.json","Ruang publik, Situs sejarah, Rekreasi, Ziarah, Museum ...",Ruang publik,0,0.0,6,True,turunan
+musim,str,-,Musim menurut bulan: Hujan (Nov-Apr) atau Kemarau (Mei-Okt),"Hujan, Kemarau",Hujan,0,0.0,2,True,turunan
+wisnus,int,orang,Jumlah kunjungan wisatawan nusantara pada destinasi dan bulan tersebut; 0 berarti tidak ada kunjungan tercatat,0 s.d. 60437,48625,0,0.0,153,True,mentah
+wisman,int,orang,Jumlah kunjungan wisatawan mancanegara pada destinasi dan bulan tersebut; 0 berarti tidak ada kunjungan tercatat,0 s.d. 757,25,0,0.0,63,True,mentah
+total_kunjungan,int,orang,wisnus + wisman,0 s.d. 60507,48650,0,0.0,152,True,turunan
+persen_wisman,float,persen,Porsi wisatawan mancanegara terhadap total kunjungan; 0 bila total kunjungan 0,0 s.d. 22.22,0.05,0,0.0,83,True,turunan
+kunjungan_per_hari,float,orang/hari,total_kunjungan dibagi hari_dalam_bulan,0 s.d. 1952,1569.35,0,0.0,173,True,turunan
+kategori_ukuran,str,-,"Kelompok ukuran total kunjungan: kecil, sedang, besar (tiga kelompok sama banyak, qcut)","besar, kecil, sedang",besar,0,0.0,3,True,turunan
+peringkat_bulanan,int,peringkat,Peringkat total kunjungan destinasi dalam bulan yang sama (1 = tertinggi; seri berbagi peringkat),1 s.d. 16,1,0,0.0,16,True,turunan
+pertumbuhan_mom_pct,float,persen,Perubahan total kunjungan terhadap bulan sebelumnya pada destinasi yang sama; kosong untuk Januari dan bila bulan sebelumnya 0,-90.01 s.d. 1671,-5.98,17,8.9,155,False,turunan
+indeks_vs_rata2,float,rasio,"total_kunjungan dibagi rata-rata total kunjungan destinasi itu selama 2025 (1,0 = rata-rata)",0 s.d. 4.176,1.069,0,0.0,144,True,turunan
+diduga_salinan,bool,-,True bila angka bulan ini identik dengan bulan lain di >= 14 dari 16 destinasi (diduga disalin pada data sumber); nilai tidak diubah,"False, True",False,0,0.0,2,True,turunan
+pencilan_iqr,bool,-,"True bila total kunjungan pencilan menurut aturan IQR 1,5x di dalam destinasinya; hanya penanda","False, True",False,0,0.0,2,True,turunan
+suhu_rata2_c,float,derajat Celsius,"Rata-rata suhu harian 2 m di atas tanah selama bulan itu (Open-Meteo, titik Kota Surabaya)",26.65 s.d. 29.18,26.65,0,0.0,12,True,cuaca
+suhu_maks_c,float,derajat Celsius,Suhu harian tertinggi dalam bulan itu,31.9 s.d. 35.3,31.9,0,0.0,9,True,cuaca
+suhu_min_c,float,derajat Celsius,Suhu harian terendah dalam bulan itu,22.2 s.d. 24.1,23.6,0,0.0,8,True,cuaca
+curah_hujan_mm,float,mm,Total curah hujan selama bulan itu,10.6 s.d. 382.9,378.2,0,0.0,12,True,cuaca
+jam_hujan,float,jam,Total jam hujan selama bulan itu,40 s.d. 387,387.0,0,0.0,12,True,cuaca
+hari_hujan,int,hari,Jumlah hari dengan curah hujan >= 1 mm,4 s.d. 31,31,0,0.0,10,True,cuaca
+sinar_matahari_jam,float,jam,Total durasi sinar matahari selama bulan itu (dari detik ke jam),236.7 s.d. 337.9,236.67,0,0.0,12,True,cuaca
+angin_maks_kmh,float,km/jam,Kecepatan angin maksimum 10 m dalam bulan itu,14.1 s.d. 24.8,24.8,0,0.0,11,True,cuaca
+hujan_lebat,bool,-,"True bila curah_hujan_mm >= median 12 bulan (190,75 mm)","False, True",True,0,0.0,2,True,turunan
+total_kunjungan_minmax,float,0-1,total_kunjungan diskalakan min-max; parameter di docs/scaler_params.json,0 s.d. 1,0.804,0,0.0,138,True,hasil_scaling
+total_kunjungan_zscore,float,simpangan baku,"total_kunjungan distandarkan (z-score, ddof=0)",-0.5871 s.d. 4.238,3.2927,0,0.0,151,True,hasil_scaling
+curah_hujan_mm_minmax,float,0-1,curah_hujan_mm diskalakan min-max,0 s.d. 1,0.9874,0,0.0,12,True,hasil_scaling
+curah_hujan_mm_zscore,float,simpangan baku,"curah_hujan_mm distandarkan (z-score, ddof=0)",-1.34 s.d. 1.52,1.4839,0,0.0,12,True,hasil_scaling

@@ -1,0 +1,24 @@
+{
+  "kolom": "total_pendapatan",
+  "minmax": {
+    "min": 50000.0,
+    "max": 2000000.0
+  },
+  "zscore": {
+    "mean": 545166.6666666666,
+    "std": 461120.03149417636,
+    "ddof": 1
+  },
+  "contoh_tanpa_leakage": {
+    "pembagian": "kronologis 80% latih / 20% uji (berdasarkan tanggal)",
+    "n_latih": 120,
+    "n_uji": 30,
+    "parameter_dari_data_latih": {
+      "min": 50000.0,
+      "max": 2000000.0,
+      "mean": 545000.0,
+      "std": 457507.4045412643
+    }
+  },
+  "catatan": "Parameter minmax/zscore dihitung dari seluruh 150 baris untuk tujuan perbandingan deskriptif. Untuk pemodelan, gunakan parameter dari data latih saja (lihat contoh_tanpa_leakage)."
+}

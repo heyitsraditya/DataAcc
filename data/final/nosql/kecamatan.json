@@ -1,0 +1,440 @@
+[
+  {
+    "_id": "kec-357801",
+    "kode_kemendagri": "35.78.01",
+    "nama": "Karang Pilang",
+    "kodepos": [
+      {
+        "dari": 60221,
+        "sampai": 60223
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Karang Pilang Kebraon Kedurus Warugunung",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357802",
+    "kode_kemendagri": "35.78.02",
+    "nama": "Wonocolo",
+    "kodepos": [
+      {
+        "dari": 60236,
+        "sampai": 60239
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Bendul Merisi Jemur Wonosari Margorejo Sidosermo Siwalan Kerto",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357803",
+    "kode_kemendagri": "35.78.03",
+    "nama": "Rungkut",
+    "kodepos": [
+      {
+        "dari": 60295,
+        "sampai": 60298
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Kali Rungkut Kedung Baruk Medokan Ayu Penjaringan Sari Rungkut Kidul Wonorejo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357804",
+    "kode_kemendagri": "35.78.04",
+    "nama": "Wonokromo",
+    "kodepos": [
+      {
+        "dari": 60241,
+        "sampai": 60246
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Darmo Jagir Ngagel Ngagelrejo Sawunggaling Wonokromo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357805",
+    "kode_kemendagri": "35.78.05",
+    "nama": "Tegalsari",
+    "kodepos": [
+      {
+        "dari": 60261,
+        "sampai": 60265
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Dr. Sutomo Kedungdoro Keputran Tegalsari Wonorejo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357806",
+    "kode_kemendagri": "35.78.06",
+    "nama": "Sawahan",
+    "kodepos": [
+      {
+        "dari": 60251,
+        "sampai": 60256
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Banyu Urip Kupang Krajan Pakis Patemon Putat Jaya Sawahan",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357807",
+    "kode_kemendagri": "35.78.07",
+    "nama": "Genteng",
+    "kodepos": [
+      {
+        "dari": 60271,
+        "sampai": 60275
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Embong Kaliasin Genteng Kapasari Ketabang Peneleh",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357808",
+    "kode_kemendagri": "35.78.08",
+    "nama": "Gubeng",
+    "kodepos": [
+      {
+        "dari": 60281,
+        "sampai": 60286
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Airlangga Barata Jaya Gubeng Kertajaya Mojo Pucangsewu",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357809",
+    "kode_kemendagri": "35.78.09",
+    "nama": "Sukolilo",
+    "kodepos": [
+      {
+        "dari": 60111,
+        "sampai": 60111
+      },
+      {
+        "dari": 60117,
+        "sampai": 60119
+      }
+    ],
+    "jumlah_kelurahan": 7,
+    "daftar_kelurahan_teks": "Gebang Putih Keputih Klampisngasem Medokan Semampir Menur Pumpungan Nginden Jangkungan Semolowaru",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357810",
+    "kode_kemendagri": "35.78.10",
+    "nama": "Tambaksari",
+    "kodepos": [
+      {
+        "dari": 60131,
+        "sampai": 60138
+      }
+    ],
+    "jumlah_kelurahan": 8,
+    "daftar_kelurahan_teks": "Dukuh Setro Gading Kapas Madya Pacar Kembang Pacar Keling Ploso Rangkah Tambaksari",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357811",
+    "kode_kemendagri": "35.78.11",
+    "nama": "Simokerto",
+    "kodepos": [
+      {
+        "dari": 60141,
+        "sampai": 60145
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Kapasan Sidodadi Simokerto Simolawang Tambakrejo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357812",
+    "kode_kemendagri": "35.78.12",
+    "nama": "Pabean Cantian",
+    "kodepos": [
+      {
+        "dari": 60161,
+        "sampai": 60164
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Bongkaran Krembangan Utara Nyamplungan Tanjung Perak",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357813",
+    "kode_kemendagri": "35.78.13",
+    "nama": "Bubutan",
+    "kodepos": [
+      {
+        "dari": 60171,
+        "sampai": 60174
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Alun-Alun Contong Bubutan Gundih Jepara Tembok Dukuh",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357814",
+    "kode_kemendagri": "35.78.14",
+    "nama": "Tandes",
+    "kodepos": [
+      {
+        "dari": 60185,
+        "sampai": 60186
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Balongsari Banjar Sugihan Karang Poh Manukan Kulon Manukan Wetan Tandes",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357815",
+    "kode_kemendagri": "35.78.15",
+    "nama": "Krembangan",
+    "kodepos": [
+      {
+        "dari": 60175,
+        "sampai": 60179
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Dupak Kemayoran Krembangan Selatan Morokrembangan Perak Barat",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357816",
+    "kode_kemendagri": "35.78.16",
+    "nama": "Semampir",
+    "kodepos": [
+      {
+        "dari": 60151,
+        "sampai": 60155
+      }
+    ],
+    "jumlah_kelurahan": 5,
+    "daftar_kelurahan_teks": "Ampel Pegirian Sidotopo Ujung Wonokusumo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357817",
+    "kode_kemendagri": "35.78.17",
+    "nama": "Kenjeran",
+    "kodepos": [
+      {
+        "dari": 60126,
+        "sampai": 60129
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Bulakbanteng Tambakwedi Tanah Kalikedinding Sidotopo Wetan",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357818",
+    "kode_kemendagri": "35.78.18",
+    "nama": "Lakarsantri",
+    "kodepos": [
+      {
+        "dari": 60211,
+        "sampai": 60215
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Bangkingan Jeruk Lakarsantri Lidah Kulon Lidah Wetan Sumur Welut",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357819",
+    "kode_kemendagri": "35.78.19",
+    "nama": "Benowo",
+    "kodepos": [
+      {
+        "dari": 60191,
+        "sampai": 60192
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Kandangan Romokalisari Sememi Tambak Osowilangun",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357820",
+    "kode_kemendagri": "35.78.20",
+    "nama": "Wiyung",
+    "kodepos": [
+      {
+        "dari": 60227,
+        "sampai": 60229
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Babatan Balasklumprik Jajar Tunggal Wiyung",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357821",
+    "kode_kemendagri": "35.78.21",
+    "nama": "Dukuh Pakis",
+    "kodepos": [
+      {
+        "dari": 60224,
+        "sampai": 60226
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Dukuh Kupang Dukuh Pakis Gunung Sari Pradah Kalikendal",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357822",
+    "kode_kemendagri": "35.78.22",
+    "nama": "Gayungan",
+    "kodepos": [
+      {
+        "dari": 60234,
+        "sampai": 60235
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Dukuh Menanggal Gayungan Ketintang Menanggal",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357823",
+    "kode_kemendagri": "35.78.23",
+    "nama": "Jambangan",
+    "kodepos": [
+      {
+        "dari": 60232,
+        "sampai": 60233
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Jambangan Karah Kebonsari Pagesangan",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357824",
+    "kode_kemendagri": "35.78.24",
+    "nama": "Tenggilis Mejoyo",
+    "kodepos": [
+      {
+        "dari": 60291,
+        "sampai": 60292
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Kendangsari Kutisari Panjang Jiwo Tenggilis Mejoyo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357825",
+    "kode_kemendagri": "35.78.25",
+    "nama": "Gunung Anyar",
+    "kodepos": [
+      {
+        "dari": 60293,
+        "sampai": 60294
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Gunung Anyar Gunung Anyar Tambak Rungkut Menanggal Rungkut Tengah",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357826",
+    "kode_kemendagri": "35.78.26",
+    "nama": "Mulyorejo",
+    "kodepos": [
+      {
+        "dari": 60112,
+        "sampai": 60116
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Dukuh Sutorejo Kalijudan Kalisari Kejawan Putih Tambak Manyar Sabrangan Mulyorejo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357827",
+    "kode_kemendagri": "35.78.27",
+    "nama": "Sukomanunggal",
+    "kodepos": [
+      {
+        "dari": 60187,
+        "sampai": 60189
+      }
+    ],
+    "jumlah_kelurahan": 6,
+    "daftar_kelurahan_teks": "Putatgede Simomulyo Simomulyo Baru Sonokwijenan Sukomanunggal Tanjungsari",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357828",
+    "kode_kemendagri": "35.78.28",
+    "nama": "Asemrowo",
+    "kodepos": [
+      {
+        "dari": 60182,
+        "sampai": 60183
+      }
+    ],
+    "jumlah_kelurahan": 3,
+    "daftar_kelurahan_teks": "Asemrowo Genting Kalianak Tambak Sarioso",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357829",
+    "kode_kemendagri": "35.78.29",
+    "nama": "Bulak",
+    "kodepos": [
+      {
+        "dari": 60122,
+        "sampai": 60125
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Bulak Kedungcowek Kenjeran Sukolilo Baru",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357830",
+    "kode_kemendagri": "35.78.30",
+    "nama": "Pakal",
+    "kodepos": [
+      {
+        "dari": 60194,
+        "sampai": 60197
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Babat Jerawat Benowo Pakal Sumberejo",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  },
+  {
+    "_id": "kec-357831",
+    "kode_kemendagri": "35.78.31",
+    "nama": "Sambikerep",
+    "kodepos": [
+      {
+        "dari": 60216,
+        "sampai": 60219
+      }
+    ],
+    "jumlah_kelurahan": 4,
+    "daftar_kelurahan_teks": "Bringin Made Lontar Sambikerep",
+    "sumber": "Wikipedia ID, CC BY-SA 4.0"
+  }
+]

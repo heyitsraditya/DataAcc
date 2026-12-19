@@ -1,218 +1,115 @@
 {
-  "dibuat_pada": "2026-12-01T08:22:17",
-  "notebook": "notebooks/Pertemuan09_Transformasi_Data_EventBudaya.ipynb",
-  "penulis": "I Gede Raditya Ananda Putra (2501010024)",
-  "sumber": "data/interim/event_budaya_bersih.csv",
-  "lingkungan": {
-    "python": "3.13.18",
-    "pandas": "3.0.5"
-  },
-  "jumlah_baris": {
-    "awal": 150,
-    "akhir": 150
-  },
-  "kolom_awal": [
-    "id_tiket",
-    "tanggal_event",
-    "nama_event",
-    "kabupaten",
-    "jenis_tiket",
-    "asal_pengunjung",
-    "jumlah_tiket",
-    "harga_satuan",
-    "durasi_menit",
-    "komentar"
+  "modul": 9,
+  "masukan": [
+    "data/interim/kunjungan_bersih.csv",
+    "data/interim/cuaca_harian_bersih.csv"
   ],
-  "kolom_akhir": [
-    "id_tiket",
-    "tanggal_event",
-    "nama_event",
-    "kabupaten",
-    "jenis_tiket",
-    "asal_pengunjung",
-    "jumlah_tiket",
-    "harga_satuan",
-    "durasi_menit",
-    "komentar",
-    "jenis_tiket_raw",
-    "asal_pengunjung_raw",
-    "tanggal",
-    "tahun",
-    "bulan",
-    "nama_bulan",
-    "kuartal",
-    "nama_hari",
-    "minggu_ke",
-    "akhir_pekan",
-    "high_season",
-    "periode_galungan",
-    "hari_nyepi",
-    "libur_nasional",
-    "komentar_bersih",
-    "komentar_token",
-    "jumlah_kata",
-    "total_pendapatan",
-    "pendapatan_per_menit",
-    "segmen_durasi",
-    "segmen_harga",
-    "ukuran_grup",
-    "komentar_negatif",
-    "tiket_30_hari",
-    "hari_sejak_transaksi_sebelumnya",
-    "is_mancanegara",
-    "total_pendapatan_minmax",
-    "total_pendapatan_zscore"
-  ],
-  "kolom_baru": [
-    "jenis_tiket_raw",
-    "asal_pengunjung_raw",
-    "tanggal",
-    "tahun",
-    "bulan",
-    "nama_bulan",
-    "kuartal",
-    "nama_hari",
-    "minggu_ke",
-    "akhir_pekan",
-    "high_season",
-    "periode_galungan",
-    "hari_nyepi",
-    "libur_nasional",
-    "komentar_bersih",
-    "komentar_token",
-    "jumlah_kata",
-    "total_pendapatan",
-    "pendapatan_per_menit",
-    "segmen_durasi",
-    "segmen_harga",
-    "ukuran_grup",
-    "komentar_negatif",
-    "tiket_30_hari",
-    "hari_sejak_transaksi_sebelumnya",
-    "is_mancanegara",
-    "total_pendapatan_minmax",
-    "total_pendapatan_zscore"
-  ],
-  "kolom_diubah_di_tempat": {
-    "jenis_tiket": "dibakukan via MAPPING_TIKET, asli di jenis_tiket_raw, dtype category (ordered)",
-    "asal_pengunjung": "dibakukan via MAPPING_ASAL, asli di asal_pengunjung_raw, dtype category",
-    "nama_event, kabupaten": "dtype category (nilai tidak berubah)"
-  },
-  "derived_feature": [
+  "baris_masukan_kunjungan": 352,
+  "baris_dianalisis": 192,
+  "kolom_akhir": 34,
+  "alasan_filter": "hanya tahun 2025 yang lengkap 12 bulan",
+  "langkah": [
     {
-      "fitur": "total_pendapatan",
-      "teknik": "aritmetika (jumlah_tiket × harga_satuan)",
-      "alasan_domain": "Nilai uang nyata per transaksi; dasar laporan pendapatan event."
+      "langkah": "2 mapping",
+      "kolom": "jenis_wisata",
+      "cara": "kamus eksplisit nama_destinasi -> jenis",
+      "alasan": "mengelompokkan 16 destinasi agar bisa dibandingkan"
     },
     {
-      "fitur": "pendapatan_per_menit",
-      "teknik": "rasio (total_pendapatan / durasi_menit)",
-      "alasan_domain": "Efisiensi slot panggung; membandingkan pertunjukan pendek vs panjang secara adil."
+      "langkah": "2 mapping",
+      "kolom": "musim",
+      "cara": "kamus eksplisit bulan -> Hujan/Kemarau (Nov-Apr / Mei-Okt)",
+      "alasan": "membandingkan kunjungan antar-musim"
     },
     {
-      "fitur": "segmen_durasi",
-      "teknik": "binning domain (pd.cut)",
-      "alasan_domain": "Kebutuhan fasilitas (istirahat, konsumsi) berbeda menurut lama acara."
+      "langkah": "3 fitur turunan",
+      "kolom": "total_kunjungan",
+      "cara": "wisnus + wisman",
+      "alasan": "ukuran utama keramaian"
     },
     {
-      "fitur": "segmen_harga",
-      "teknik": "binning domain (pd.cut)",
-      "alasan_domain": "Segmentasi Ekonomis/Menengah/Premium untuk strategi harga dan promosi."
+      "langkah": "3 fitur turunan",
+      "kolom": "persen_wisman",
+      "cara": "wisman / total * 100; 0 bila total 0",
+      "alasan": "tingkat kunjungan mancanegara"
     },
     {
-      "fitur": "ukuran_grup",
-      "teknik": "binning jumlah_tiket (pd.cut)",
-      "alasan_domain": "Membedakan individu, keluarga, dan rombongan tur/sekolah untuk paket grup."
+      "langkah": "3 fitur turunan",
+      "kolom": "kuartal",
+      "cara": "(bulan - 1) // 3 + 1",
+      "alasan": "agregasi triwulan"
     },
     {
-      "fitur": "akhir_pekan",
-      "teknik": "fitur waktu (dayofweek ≥ 5)",
-      "alasan_domain": "Wisatawan domestik cenderung datang Sabtu–Minggu; dasar penjadwalan staf."
+      "langkah": "3 fitur turunan",
+      "kolom": "hari_dalam_bulan",
+      "cara": "days_in_month kalender",
+      "alasan": "koreksi panjang bulan"
     },
     {
-      "fitur": "high_season",
-      "teknik": "fitur waktu + pengetahuan domain (bulan 7, 8, 12)",
-      "alasan_domain": "Puncak wisman (liburan musim panas) dan Natal–Tahun Baru."
+      "langkah": "3 fitur turunan",
+      "kolom": "kunjungan_per_hari",
+      "cara": "total_kunjungan / hari_dalam_bulan",
+      "alasan": "perbandingan adil antar-bulan"
     },
     {
-      "fitur": "periode_galungan",
-      "teknik": "fitur kalender Bali (Galungan s.d. Kuningan)",
-      "alasan_domain": "Momen budaya yang memengaruhi ketersediaan pengisi acara dan minat wisatawan."
+      "langkah": "3 fitur turunan",
+      "kolom": "kategori_ukuran",
+      "cara": "pd.qcut(total_kunjungan, 3)",
+      "alasan": "kelompok kecil/sedang/besar"
     },
     {
-      "fitur": "komentar_negatif",
-      "teknik": "flag kata kunci dari token komentar",
-      "alasan_domain": "Mengukur porsi keluhan (antrean, parkir, petunjuk arah) untuk perbaikan layanan."
+      "langkah": "3 fitur turunan",
+      "kolom": "hujan_lebat",
+      "cara": "curah_hujan_mm >= median bulanan (190.8 mm)",
+      "alasan": "penanda bulan basah"
     },
     {
-      "fitur": "tiket_30_hari",
-      "teknik": "rolling 30 hari per event (setelah sort tanggal)",
-      "alasan_domain": "Momentum penjualan; sinyal untuk menambah kuota atau staf."
+      "langkah": "3 fitur turunan",
+      "kolom": "peringkat_bulanan",
+      "cara": "rank total dalam bulan, menurun",
+      "alasan": "destinasi terlaris per bulan"
     },
     {
-      "fitur": "hari_sejak_transaksi_sebelumnya",
-      "teknik": "diff tanggal per event (setelah sort)",
-      "alasan_domain": "Jeda antar penjualan; jeda panjang = event sepi, perlu promosi."
+      "langkah": "3 fitur turunan",
+      "kolom": "pertumbuhan_mom_pct",
+      "cara": "perubahan % terhadap bulan sebelumnya per destinasi (kosong bila bulan lalu 0 atau Januari)",
+      "alasan": "tren bulanan"
     },
     {
-      "fitur": "is_mancanegara",
-      "teknik": "encoding biner",
-      "alasan_domain": "Proporsi wisman per event; input numerik untuk model."
+      "langkah": "3 fitur turunan",
+      "kolom": "indeks_vs_rata2",
+      "cara": "total / rata-rata destinasi itu",
+      "alasan": "membandingkan lonjakan lintas skala"
+    },
+    {
+      "langkah": "4 reshape",
+      "kolom": "wide, long",
+      "cara": "pivot (destinasi x bulan) lalu melt kembali",
+      "alasan": "dua bentuk untuk keperluan berbeda"
+    },
+    {
+      "langkah": "5 scaling",
+      "kolom": "total_kunjungan_minmax, total_kunjungan_zscore",
+      "cara": "min-max (0-1) dan z-score (ddof=0); parameter disimpan",
+      "alasan": "skala sebanding"
+    },
+    {
+      "langkah": "5 scaling",
+      "kolom": "curah_hujan_mm_minmax, curah_hujan_mm_zscore",
+      "cara": "min-max (0-1) dan z-score (ddof=0); parameter disimpan",
+      "alasan": "skala sebanding"
     }
   ],
-  "temuan_kualitas_data": [
-    "harga_satuan tidak konsisten dengan jenis_tiket (keempat tingkat harga muncul di semua jenis tiket). Data tidak diubah; segmen_harga diturunkan langsung dari harga_satuan. Perlu konfirmasi ke pemilik data.",
-    "Transaksi pada hari Nyepi: 0"
+  "berkas_keluaran": [
+    "data/processed/kunjungan_transformed.csv",
+    "data/processed/kunjungan_transformed.parquet",
+    "data/processed/kunjungan_wide.csv",
+    "data/processed/kunjungan_long.csv",
+    "docs/mapping_kategori.json",
+    "docs/scaler_params.json"
   ],
-  "langkah": [
-    "1. Baca CSV interim (tanpa menulis ulang file input)",
-    "2. Mapping eksplisit jenis_tiket & asal_pengunjung (strip, lower, map, fillna 'Tidak Diketahui'), simpan kolom _raw",
-    "3. Konversi kolom kategori ke dtype category",
-    "4. Parsing tanggal dua format eksplisit (%Y-%m-%d dan %d/%m/%Y), NaT = 0",
-    "5. Fitur kalender & konteks Bali (high_season, periode_galungan, hari_nyepi, libur_nasional)",
-    "6. Normalisasi teks komentar (lowercase, hapus tanda baca/emotikon, stopword tanpa membuang kata negasi)",
-    "7. Derived feature numerik, binning, flag teks, tren rolling 30 hari (setelah sort tanggal)",
-    "8. Reshape WIDE (pivot_table) dan LONG (melt) + verifikasi total",
-    "9. Scaling total_pendapatan (min-max & z-score), parameter disimpan, demo anti-leakage",
-    "10. Cek k-anonymity quasi-identifier",
-    "11. Simpan CSV/parquet dan dokumentasi JSON"
-  ],
-  "verifikasi": {
-    "nat_tanggal": 0,
-    "kategori_jenis_tiket": [
-      "Pelajar",
-      "Reguler",
-      "VIP"
-    ],
-    "kategori_asal_pengunjung": [
-      "Domestik",
-      "Mancanegara"
-    ],
-    "total_tiket_df_wide_long": [
-      643,
-      643,
-      643
-    ],
-    "jumlah_derived_feature": 12
-  },
-  "output": {
-    "data": [
-      "data/processed/event_budaya_transformed.csv",
-      "data/processed/event_budaya_long.csv",
-      "data/processed/event_budaya_wide.csv",
-      "data/processed/event_budaya_transformed.parquet",
-      "data/processed/event_budaya_long.parquet",
-      "data/processed/event_budaya_wide.parquet"
-    ],
-    "dokumentasi": [
-      "docs/mapping_kategori.json",
-      "docs/scaler_params.json",
-      "docs/catatan_transformasi.json"
-    ],
-    "grafik": [
-      "reports/figures/pendapatan_per_event.png",
-      "reports/figures/perbandingan_scaling.png",
-      "reports/figures/tiket_event_asal.png"
-    ]
-  }
+  "grafik": [
+    "reports/figures/perbandingan_scaling.png",
+    "reports/figures/kunjungan_jenis_musim.png"
+  ]
 }

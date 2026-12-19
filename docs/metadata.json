@@ -1,6 +1,6 @@
 {
-  "judul": "Dataset Event Budaya Bali Hasil Praktikum BIFP-243",
-  "deskripsi": "Dataset tiket event budaya di Bali (150 transaksi, fiktif) hasil pembersihan (Pertemuan 8) dan transformasi (Pertemuan 9) pada praktikum Akuisisi dan Manajemen Data.",
+  "judul": "Dataset Kunjungan Wisata per Destinasi dan Cuaca Bulanan Kota Surabaya 2025",
+  "deskripsi": "Kunjungan wisatawan nusantara dan mancanegara pada 16 destinasi wisata Kota Surabaya per bulan (Januari-Desember 2025), digabung dengan ringkasan cuaca bulanan Open-Meteo. Hasil akuisisi (UTS) dan pembersihan, transformasi, serta dokumentasi (Modul 08-10).",
   "versi": "1.0.1",
   "penanggung_jawab": {
     "nama": "I Gede Raditya Ananda Putra",
@@ -8,31 +8,49 @@
     "kontak": "github.com/heyitsraditya"
   },
   "institusi": "INSTIKI - Program Studi Informatika",
+  "mata_kuliah": "BIFP-243 Akuisisi dan Manajemen Data (dosen: Dr. I Gede Totok Suryawan, S.Kom., M.T.)",
   "sumber_data": [
     {
-      "nama": "event_budaya_bersih.csv - lampiran tugas Latihan Transformasi Data (data contoh fiktif dari dosen)",
-      "url": "https://elsa.instiki.ac.id/mod/assign/view.php?id=184829",
-      "metode": "unduh lampiran dari LMS Elsa pada 26 November 2026, lalu diproses di Pertemuan 8-9",
-      "lisensi": "tidak dinyatakan oleh dosen; dipakai untuk keperluan pembelajaran"
+      "nama": "Banyaknya Kunjungan Wisatawan Nusantara dan Wisatawan Mancanegara menurut Tempat Wisata",
+      "penerbit": "Pemerintah Kota Surabaya, melalui katalog data.go.id",
+      "url": "https://data.go.id/dataset/dataset/banyaknya-kunjungan-wisatawan-nusantara-dan-wisatawan-mancanegara-menurut-tempat-wisata-ta-2025",
+      "metode": "unduh manual lewat peramban pada 17 November 2026; MD5 dicatat di provenance.csv",
+      "md5_berkas_mentah": "2658a38dff0ec62756fbd1147fd6914a",
+      "lisensi": "tidak dicantumkan pada metadata katalog; status akses 'Terbuka'. Dipakai untuk keperluan akademik non-komersial."
+    },
+    {
+      "nama": "Open-Meteo Historical Weather API (cuaca harian titik Kota Surabaya, 2025)",
+      "penerbit": "Open-Meteo.com",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "metode": "satu request API tanpa key; JSON mentah disimpan di data/raw",
+      "lisensi": "CC BY 4.0 (wajib atribusi ke Open-Meteo)"
+    },
+    {
+      "nama": "Wikipedia ID: Daftar kecamatan dan kelurahan di Kota Surabaya (hanya dipakai di Modul 12)",
+      "penerbit": "Wikipedia",
+      "url": "https://id.wikipedia.org/wiki/Daftar_kecamatan_dan_kelurahan_di_Kota_Surabaya",
+      "metode": "scraping HTML setelah memeriksa robots.txt",
+      "lisensi": "CC BY-SA 4.0"
     }
   ],
   "periode_cakupan": {
-    "mulai": "2026-03-01",
-    "selesai": "2026-08-26"
+    "mulai": "2025-01",
+    "selesai": "2025-12"
   },
-  "jumlah_record": 150,
-  "jumlah_kolom": 38,
+  "jumlah_record": 192,
+  "jumlah_kolom": 34,
   "format_berkas": [
     "csv"
   ],
-  "lisensi_dataset": "CC BY-NC 4.0",
+  "lisensi_dataset": "CC BY-NC 4.0 (turunan; atribusi ke Pemerintah Kota Surabaya dan Open-Meteo wajib)",
   "berisi_data_pribadi": false,
-  "tindakan_privasi": "Data fiktif; tidak ada nama, kontak, atau identitas pengunjung pada seluruh kolom",
-  "batasan_penggunaan": "Hanya mencakup Maret-Agustus 2026 sehingga tidak dapat dipakai untuk menyimpulkan pola musiman tahunan; harga_satuan tidak konsisten dengan jenis_tiket sehingga analisis harga per jenis tiket perlu konfirmasi ke pemilik data.",
-  "waktu_pembuatan": "2026-12-10T10:46:52",
-  "berkas": "data/processed/dataset_event_budaya_v1.0.1.csv",
-  "checksum_sha256": "fc2f7e01d5b54f9c62558db346f8a3790385c07fbcbdc8c6d6a8528f9f143a1f",
+  "tindakan_privasi": "Data agregat per destinasi per bulan; tidak ada nama, kontak, atau identitas individu",
+  "batasan_penggunaan": "Tiga bulan ditandai diduga_salinan (Juli, November 2025, dan Oktober 2026 di data mentah) sehingga kesimpulan antar-bulan perlu hati-hati; cuaca memakai satu titik koordinat untuk seluruh kota; hanya 12 bulan sehingga tidak cocok untuk inferensi statistik berkekuatan tinggi.",
+  "waktu_pembuatan": "2026-12-19",
+  "berkas": "data/final/dataset_kunjungan_surabaya_v1.0.1.csv",
+  "checksum_sha256": "f809504e1bfb1071307f9f06597cbb240a5a0adc75a36f8ae43bb5dd6dc2aef3",
   "data_dictionary": "docs/data_dictionary.csv",
   "riwayat_transformasi": "docs/catatan_transformasi.json",
-  "cara_sitasi": "Putra, I G. R. A. (2026). Dataset Event Budaya Bali Praktikum BIFP-243, versi 1.0.1. INSTIKI."
+  "riwayat_pembersihan": "docs/cleaning_log.csv",
+  "cara_sitasi": "Putra, I G. R. A. (2026). Dataset Kunjungan Wisata dan Cuaca Kota Surabaya 2025, versi 1.0.1. INSTIKI."
 }

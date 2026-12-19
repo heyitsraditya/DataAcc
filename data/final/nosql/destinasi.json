@@ -1,0 +1,1847 @@
+[
+  {
+    "_id": "dst-01",
+    "id_sql": 1,
+    "nama": "ALUN ALUN SURABAYA BALAI PEMUDA",
+    "jenis_wisata": "Ruang publik",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 48625,
+        "wisman": 25,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 45697,
+        "wisman": 45,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 22082,
+        "wisman": 0,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 44818,
+        "wisman": 42,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 60437,
+        "wisman": 70,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 47652,
+        "wisman": 16,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 47652,
+        "wisman": 16,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 41294,
+        "wisman": 29,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 49073,
+        "wisman": 8,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 50472,
+        "wisman": 22,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 47652,
+        "wisman": 16,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 40349,
+        "wisman": 45,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      3
+    ],
+    "bulan_pencilan": [
+      3
+    ]
+  },
+  {
+    "_id": "dst-02",
+    "id_sql": 2,
+    "nama": "ARCA DJOKO DOLOG",
+    "jenis_wisata": "Situs sejarah",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 52,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 262,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 94,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 152,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 87,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 233,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 233,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 53,
+        "wisman": 7,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 63,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 63,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 233,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 285,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      11,
+      12
+    ]
+  },
+  {
+    "_id": "dst-03",
+    "id_sql": 3,
+    "nama": "JAMBOREE PLAYLAND",
+    "jenis_wisata": "Rekreasi",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 0,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 4451,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 1196,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 5068,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 13446,
+        "wisman": 0,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 3219,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 3219,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 3563,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 4875,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 5841,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 5188,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 3295,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bulan_pencilan": [
+      5
+    ]
+  },
+  {
+    "_id": "dst-04",
+    "id_sql": 4,
+    "nama": "MAKAM SAWUNGGALING",
+    "jenis_wisata": "Ziarah",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 1513,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 1398,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 1804,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 1242,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 1212,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 1778,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 1778,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 1235,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 1306,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 174,
+        "wisman": 0,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 1778,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 1306,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bulan_pencilan": [
+      10
+    ]
+  },
+  {
+    "_id": "dst-05",
+    "id_sql": 5,
+    "nama": "MAKAM SUNAN BUNGKUL",
+    "jenis_wisata": "Ziarah",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 640,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 760,
+        "wisman": 0,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 700,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 650,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 650,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 675,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 675,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 650,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 650,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 700,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 675,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 650,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "bulan_pencilan": [
+      2
+    ]
+  },
+  {
+    "_id": "dst-06",
+    "id_sql": 6,
+    "nama": "MUSEUM DR SOETOMO & GNI",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 758,
+        "wisman": 5,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 781,
+        "wisman": 10,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 75,
+        "wisman": 4,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 1397,
+        "wisman": 2,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 6336,
+        "wisman": 8,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 1633,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 1633,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 1138,
+        "wisman": 4,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 906,
+        "wisman": 2,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 1371,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 1633,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 516,
+        "wisman": 6,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_pencilan": [
+      5
+    ]
+  },
+  {
+    "_id": "dst-07",
+    "id_sql": 7,
+    "nama": "MUSEUM HOS TJOKROAMINOTO",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 1869,
+        "wisman": 19,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 1620,
+        "wisman": 42,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 352,
+        "wisman": 74,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 1637,
+        "wisman": 77,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 1392,
+        "wisman": 10,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 2015,
+        "wisman": 28,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 2015,
+        "wisman": 28,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 918,
+        "wisman": 17,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 1108,
+        "wisman": 55,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 1991,
+        "wisman": 39,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 2015,
+        "wisman": 28,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 1416,
+        "wisman": 18,
+        "pencilan_iqr": false
+      }
+    ]
+  },
+  {
+    "_id": "dst-08",
+    "id_sql": 8,
+    "nama": "MUSEUM OLAHRAGA",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 594,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 624,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 77,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 596,
+        "wisman": 2,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 1329,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 696,
+        "wisman": 46,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 696,
+        "wisman": 46,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 1033,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 395,
+        "wisman": 2,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 1604,
+        "wisman": 3,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 696,
+        "wisman": 46,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 523,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12
+    ],
+    "bulan_pencilan": [
+      10
+    ]
+  },
+  {
+    "_id": "dst-09",
+    "id_sql": 9,
+    "nama": "MUSEUM PENDIDIKAN",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 1987,
+        "wisman": 14,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 2661,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 626,
+        "wisman": 13,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 2827,
+        "wisman": 8,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 3938,
+        "wisman": 23,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 3637,
+        "wisman": 17,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 3637,
+        "wisman": 17,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 2865,
+        "wisman": 33,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 1698,
+        "wisman": 4,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 374,
+        "wisman": 21,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 3637,
+        "wisman": 17,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 1852,
+        "wisman": 18,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      2
+    ]
+  },
+  {
+    "_id": "dst-10",
+    "id_sql": 10,
+    "nama": "MUSEUM SURABAYA",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 5514,
+        "wisman": 54,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 3622,
+        "wisman": 68,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 1260,
+        "wisman": 56,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 2204,
+        "wisman": 90,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 4767,
+        "wisman": 127,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 4443,
+        "wisman": 69,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 4443,
+        "wisman": 69,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 3859,
+        "wisman": 226,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 2769,
+        "wisman": 135,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 4658,
+        "wisman": 229,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 4443,
+        "wisman": 69,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 4679,
+        "wisman": 172,
+        "pencilan_iqr": false
+      }
+    ]
+  },
+  {
+    "_id": "dst-11",
+    "id_sql": 11,
+    "nama": "MUSEUM TUGU PAHLAWAN",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 14332,
+        "wisman": 307,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 16559,
+        "wisman": 368,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 2707,
+        "wisman": 305,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 15704,
+        "wisman": 394,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 17232,
+        "wisman": 579,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 15421,
+        "wisman": 391,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 15421,
+        "wisman": 391,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 10271,
+        "wisman": 756,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 10755,
+        "wisman": 412,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 24949,
+        "wisman": 386,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 15421,
+        "wisman": 391,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 19985,
+        "wisman": 757,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_pencilan": [
+      3
+    ]
+  },
+  {
+    "_id": "dst-12",
+    "id_sql": 12,
+    "nama": "MUSEUM WRSUPRATMAN",
+    "jenis_wisata": "Museum",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 226,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 341,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 74,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 762,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 613,
+        "wisman": 1,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 609,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 609,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 574,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 195,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 1264,
+        "wisman": 1,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 609,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 338,
+        "wisman": 0,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12
+    ],
+    "bulan_pencilan": [
+      10
+    ]
+  },
+  {
+    "_id": "dst-13",
+    "id_sql": 13,
+    "nama": "RUMAH LAHIR BUNG KARNO",
+    "jenis_wisata": "Situs sejarah",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 1668,
+        "wisman": 76,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 1576,
+        "wisman": 28,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 319,
+        "wisman": 83,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 1778,
+        "wisman": 240,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 1407,
+        "wisman": 18,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 2068,
+        "wisman": 37,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 2068,
+        "wisman": 37,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 1387,
+        "wisman": 10,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 154,
+        "wisman": 29,
+        "pencilan_iqr": true
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 1853,
+        "wisman": 16,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 2068,
+        "wisman": 37,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 1162,
+        "wisman": 254,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_pencilan": [
+      3,
+      9
+    ]
+  },
+  {
+    "_id": "dst-14",
+    "id_sql": 14,
+    "nama": "SURABAYA SIGHTSEEING AND CITY TOUR (SSCT)",
+    "jenis_wisata": "Tur kota",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 312,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 144,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 112,
+        "wisman": 32,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 192,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 408,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 336,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 336,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 162,
+        "wisman": 30,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 168,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 543,
+        "wisman": 29,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 336,
+        "wisman": 0,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 703,
+        "wisman": 98,
+        "pencilan_iqr": false
+      }
+    ],
+    "bulan_tanpa_wisman": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      11
+    ]
+  },
+  {
+    "_id": "dst-15",
+    "id_sql": 15,
+    "nama": "TAMAN HIBURAN PANTAI KENJERAN",
+    "jenis_wisata": "Rekreasi",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 29935,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 19947,
+        "wisman": 28,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 3911,
+        "wisman": 5,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 39500,
+        "wisman": 7,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 36425,
+        "wisman": 15,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 28764,
+        "wisman": 15,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 28764,
+        "wisman": 15,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 15629,
+        "wisman": 30,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 14888,
+        "wisman": 5,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 16051,
+        "wisman": 7,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 28764,
+        "wisman": 15,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 32195,
+        "wisman": 9,
+        "pencilan_iqr": false
+      }
+    ]
+  },
+  {
+    "_id": "dst-16",
+    "id_sql": 16,
+    "nama": "WISATA PERAHU KALIMAS",
+    "jenis_wisata": "Rekreasi",
+    "kota": {
+      "kode": 3578,
+      "nama": "KOTA SURABAYA"
+    },
+    "kunjungan": [
+      {
+        "tahun": 2025,
+        "bulan": 1,
+        "cuaca_id": "cuaca-2025-01",
+        "wisnus": 6118,
+        "wisman": 9,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 2,
+        "cuaca_id": "cuaca-2025-02",
+        "wisnus": 4438,
+        "wisman": 29,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 3,
+        "cuaca_id": "cuaca-2025-03",
+        "wisnus": 2331,
+        "wisman": 3,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 4,
+        "cuaca_id": "cuaca-2025-04",
+        "wisnus": 11521,
+        "wisman": 8,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 5,
+        "cuaca_id": "cuaca-2025-05",
+        "wisnus": 15996,
+        "wisman": 25,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 6,
+        "cuaca_id": "cuaca-2025-06",
+        "wisnus": 20368,
+        "wisman": 12,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 7,
+        "cuaca_id": "cuaca-2025-07",
+        "wisnus": 20368,
+        "wisman": 12,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 8,
+        "cuaca_id": "cuaca-2025-08",
+        "wisnus": 14497,
+        "wisman": 67,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 9,
+        "cuaca_id": "cuaca-2025-09",
+        "wisnus": 12865,
+        "wisman": 45,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 10,
+        "cuaca_id": "cuaca-2025-10",
+        "wisnus": 13923,
+        "wisman": 12,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 11,
+        "cuaca_id": "cuaca-2025-11",
+        "wisnus": 20368,
+        "wisman": 12,
+        "pencilan_iqr": false
+      },
+      {
+        "tahun": 2025,
+        "bulan": 12,
+        "cuaca_id": "cuaca-2025-12",
+        "wisnus": 12787,
+        "wisman": 17,
+        "pencilan_iqr": false
+      }
+    ]
+  }
+]
