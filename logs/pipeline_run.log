@@ -1,0 +1,26 @@
+# Log eksekusi pipeline Modul 08-12 | mulai: 2026-12-20T23:55:08+08:00
+Keluaran turunan Modul 08-12 dihapus.
+=== Menjalankan notebooks/08_cleaning.ipynb (23:55:08) ===
+[NbConvertApp] Converting notebook notebooks/08_cleaning.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 60894 bytes to notebooks/08_cleaning.ipynb
+=== Menjalankan notebooks/09_transformasi.ipynb (23:55:11) ===
+[NbConvertApp] Converting notebook notebooks/09_transformasi.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 55028 bytes to notebooks/09_transformasi.ipynb
+=== Menjalankan notebooks/10_dataset_final.ipynb (23:55:14) ===
+[NbConvertApp] Converting notebook notebooks/10_dataset_final.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 50781 bytes to notebooks/10_dataset_final.ipynb
+=== Menjalankan notebooks/11_sqlite.ipynb (23:55:17) ===
+[NbConvertApp] Converting notebook notebooks/11_sqlite.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 76683 bytes to notebooks/11_sqlite.ipynb
+=== Menjalankan notebooks/12_nosql_json.ipynb (23:55:21) ===
+[NbConvertApp] Converting notebook notebooks/12_nosql_json.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 77939 bytes to notebooks/12_nosql_json.ipynb
+=== Menjalankan uji (pytest) ===
+.............................                                            [100%]
+29 passed in 8.08s
+# selesai: 2026-12-20T23:55:32+08:00

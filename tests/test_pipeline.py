@@ -19,7 +19,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 RAW, INTERIM, PROCESSED, FINAL, DOCS, SRC = (ROOT / "data" / "raw", ROOT / "data" / "interim", ROOT / "data" / "processed",
                                               ROOT / "data" / "final", ROOT / "docs", ROOT / "src")
-NOTEBOOKS_PIPELINE = ["08_pembersihan_data", "09_transformasi_data", "10_dataset_final", "11_sqlite", "12_nosql_json"]
+NOTEBOOKS_PIPELINE = ["08_cleaning", "09_transformasi", "10_dataset_final", "11_sqlite", "12_nosql_json"]   # nama mengikuti contoh dosen
 
 
 def md5(path):
@@ -204,6 +204,41 @@ def test_modul12_koleksi_json(db):
     total_sql = db.execute("SELECT SUM(wisnus + wisman) FROM kunjungan_bulanan").fetchone()[0]
     assert total_sql == sum(k["wisnus"] + k["wisman"] for d in dest for k in d["kunjungan"])
     assert sum(k["jumlah_kelurahan"] for k in kec) == 153
+
+
+def test_modul12_pola_akses_dan_perbandingan_model():
+    pola = pd.read_csv(DOCS / "pola_akses.csv")
+    assert {"kode", "pola_akses", "frekuensi_asumsi", "dilayani_oleh", "alasan"} <= set(pola.columns)
+    assert len(pola) >= 6 and pola["kode"].is_unique and pola["alasan"].notna().all()
+    assert {"SQL", "JSON"} <= {x.split(" ")[0] for x in pola["dilayani_oleh"]}      # keduanya dipakai
+
+    banding = pd.read_csv(DOCS / "perbandingan_model_dokumen.csv")
+    assert len(banding) == 4 and set(banding["alternatif"]) == {"embedding", "referencing"}
+    assert banding.groupby("relasi")["dipilih"].apply(lambda s: sorted(s) == ["tidak", "ya"]).all()   # satu dipilih, satu tidak, per relasi
+    cuaca = banding[banding["relasi"] == "cuaca bulanan"].set_index("alternatif")
+    assert cuaca.loc["embedding", "tempat_koreksi_satu_nilai_cuaca"] == 16 and cuaca.loc["referencing", "tempat_koreksi_satu_nilai_cuaca"] == 1
+    kun = banding[banding["relasi"] == "kunjungan bulanan"].set_index("alternatif")
+    assert kun.loc["embedding", "jumlah_dokumen"] == 16 and kun.loc["referencing", "jumlah_dokumen"] == 208
+    assert (banding["ukuran_byte"] > 0).all()
+
+
+# ---------------------------------------------------------------- struktur folder
+def test_struktur_sesuai_contoh_dosen():
+    """Folder dan nama berkas bagian P12 sama dengan contoh dosen (proyek_kunjugan_wisata_bali)."""
+    for d in ("data/raw", "data/interim", "data/processed", "data/final", "docs", "src", "notebooks", "reports/figures", "logs"):
+        assert (ROOT / d).is_dir(), f"folder {d} tidak ada"
+    assert (ROOT / "README.md").is_file()
+    assert [p.name for p in sorted((ROOT / "notebooks").glob("*.ipynb"))] == [f"{n}.ipynb" for n in NOTEBOOKS_PIPELINE]
+    assert [p.name for p in sorted((ROOT / "src").glob("*.sql"))] == ["01_skema.sql", "02_muat_data.sql", "03_uji_constraint.sql", "04_query_analitik.sql"]
+
+
+def test_readme_jalur_ada_dan_badge_colab():
+    teks = (ROOT / "README.md").read_text(encoding="utf-8")
+    jalur = set(re.findall(r"`((?:data|docs|src|notebooks|reports|logs|scripts|tests|latihan)/[A-Za-z0-9_./-]+)`", teks))
+    hilang = sorted(j for j in jalur if not (ROOT / j.rstrip("/")).exists())
+    assert jalur and not hilang, f"README menyebut jalur yang tidak ada: {hilang}"
+    for n in NOTEBOOKS_PIPELINE:                                   # satu badge Colab per notebook, mengarah ke berkas yang ada
+        assert f"colab.research.google.com/github/heyitsraditya/DataAcc/blob/main/notebooks/{n}.ipynb" in teks
 
 
 # ---------------------------------------------------------------- notebook, kerapian, keamanan
