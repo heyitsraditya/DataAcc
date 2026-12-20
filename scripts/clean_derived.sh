@@ -9,6 +9,7 @@ rm -rf data/interim data/final reports
 rm -f data/processed/kunjungan_transformed.csv data/processed/kunjungan_transformed.parquet \
       data/processed/kunjungan_wide.csv data/processed/kunjungan_long.csv
 rm -f docs/cleaning_log.csv docs/mapping_kategori.json docs/scaler_params.json docs/catatan_transformasi.json \
-      docs/data_dictionary.csv docs/metadata.json docs/CHANGELOG.md docs/erd.png
+      docs/data_dictionary.csv docs/metadata.json docs/CHANGELOG.md docs/erd.png \
+      docs/pola_akses.csv docs/perbandingan_model_dokumen.csv
 rm -f src/02_muat_data.sql
 echo "Keluaran turunan Modul 08-12 dihapus."

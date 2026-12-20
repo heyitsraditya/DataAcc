@@ -1,0 +1,8 @@
+kode,pola_akses,frekuensi_asumsi,dilayani_oleh,alasan
+P1,Menampilkan halaman detail satu destinasi lengkap dengan kunjungan 12 bulan,tinggi,JSON,"satu dokumen utuh dibaca dalam satu operasi, tanpa JOIN"
+P2,Laporan total kunjungan per jenis wisata atau per bulan lintas destinasi,sedang,SQL,agregasi ad-hoc atas 192 baris dengan GROUP BY dan fungsi jendela
+P3,Menjaga angka tetap benar saat data dimuat atau diubah,selalu,SQL,CHECK dan FOREIGN KEY menolak data rusak di tingkat mesin
+P4,"Menampilkan data kecamatan (kodepos beberapa rentang, daftar kelurahan)",rendah,JSON,bentuk bersarang dan berbeda dari data kunjungan; tidak berelasi dengan tabel kunjungan
+P5,Membandingkan kunjungan dengan cuaca bulan yang sama,sedang,"SQL (analitik), JSON (rujukan)","analitik memakai JOIN; di dokumen, cuaca disimpan sekali dan dirujuk lewat cuaca_id"
+P6,"Menambah atribut baru pada sebagian destinasi (jam buka, tiket)",kadang,JSON,"field baru cukup ditambahkan pada dokumen yang membutuhkan, tanpa ALTER TABLE"
+P7,Mengirim data ke aplikasi atau API,sedang,JSON,dokumen sudah berbentuk objek yang siap dikirim

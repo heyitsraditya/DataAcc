@@ -1,0 +1,5 @@
+relasi,alternatif,dipilih,jumlah_dokumen,ukuran_byte,operasi_baca_halaman_detail,tempat_koreksi_satu_nilai_cuaca,catatan
+kunjungan bulanan,embedding,ya,16,21787,1,,"lebih hemat 8,801 byte (29%) dari alternatif lain"
+kunjungan bulanan,referencing,tidak,208,30588,2,,"lebih besar 8,801 byte (40%) dari alternatif lain"
+cuaca bulanan,referencing,ya,28,24853,2,1.0,"lebih hemat 38,102 byte (61%) dari alternatif lain; halaman detail butuh satu baca tambahan untuk cuaca"
+cuaca bulanan,embedding,tidak,16,62955,1,16.0,"lebih besar 38,102 byte (153%) dari alternatif lain; nilai cuaca yang sama tersimpan di 16 destinasi"
