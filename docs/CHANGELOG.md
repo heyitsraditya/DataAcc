@@ -2,12 +2,12 @@
 
 Format mengikuti Keep a Changelog; versi mengikuti Semantic Versioning (MAJOR.MINOR.PATCH).
 
-## [1.0.1] - 2026-12-20
+## [1.0.1] - 2026-12-21
 ### Diperbaiki
 - Kolom hasil scaling (`*_minmax`, `*_zscore`) dibulatkan dari 6 ke 4 desimal (730 nilai berubah) agar berkas lebih ringkas.
 - Struktur kolom tidak berubah (PATCH). Parameter scaling di `docs/scaler_params.json` tetap sama.
 
-## [1.0.0] - 2026-12-20
+## [1.0.0] - 2026-12-21
 ### Ditambahkan
 - Rilis awal: 192 record, 34 kolom, periode Januari-Desember 2025, 16 destinasi.
 - Fitur turunan Modul 09 (lihat `docs/catatan_transformasi.json`) dan mapping kategori (`docs/mapping_kategori.json`).

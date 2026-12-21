@@ -223,6 +223,14 @@ def test_modul12_pola_akses_dan_perbandingan_model():
 
 
 # ---------------------------------------------------------------- struktur folder
+def test_changelog_proyek_ada():
+    """CHANGELOG.md = versi dataset (harus punya [Belum Dirilis]); CHANGELOG_PROYEK.md = perubahan kode/struktur."""
+    log = (DOCS / "CHANGELOG.md").read_text(encoding="utf-8")
+    assert "## [Belum Dirilis]" in log
+    proyek = (DOCS / "CHANGELOG_PROYEK.md").read_text(encoding="utf-8")
+    assert proyek.startswith("# CHANGELOG Proyek") and "## 2026-12-21" in proyek
+
+
 def test_struktur_sesuai_contoh_dosen():
     """Folder dan nama berkas bagian P12 sama dengan contoh dosen (proyek_kunjugan_wisata_bali)."""
     for d in ("data/raw", "data/interim", "data/processed", "data/final", "docs", "src", "notebooks", "reports/figures", "logs"):

@@ -46,7 +46,7 @@
   "berisi_data_pribadi": false,
   "tindakan_privasi": "Data agregat per destinasi per bulan; tidak ada nama, kontak, atau identitas individu",
   "batasan_penggunaan": "Tiga bulan ditandai diduga_salinan (Juli, November 2025, dan Oktober 2026 di data mentah) sehingga kesimpulan antar-bulan perlu hati-hati; cuaca memakai satu titik koordinat untuk seluruh kota; hanya 12 bulan sehingga tidak cocok untuk inferensi statistik berkekuatan tinggi.",
-  "waktu_pembuatan": "2026-12-20",
+  "waktu_pembuatan": "2026-12-21",
   "berkas": "data/final/dataset_kunjungan_surabaya_v1.0.1.csv",
   "checksum_sha256": "f809504e1bfb1071307f9f06597cbb240a5a0adc75a36f8ae43bb5dd6dc2aef3",
   "data_dictionary": "docs/data_dictionary.csv",

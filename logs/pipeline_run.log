@@ -1,26 +1,59 @@
-# Log eksekusi pipeline Modul 08-12 | mulai: 2026-12-20T23:55:08+08:00
+# Log eksekusi pipeline Modul 08-12 | mulai: 2026-12-21T23:17:43+08:00
 Keluaran turunan Modul 08-12 dihapus.
-=== Menjalankan notebooks/08_cleaning.ipynb (23:55:08) ===
+=== Menjalankan notebooks/08_cleaning.ipynb (23:17:43) ===
 [NbConvertApp] Converting notebook notebooks/08_cleaning.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
 [NbConvertApp] Writing 60894 bytes to notebooks/08_cleaning.ipynb
-=== Menjalankan notebooks/09_transformasi.ipynb (23:55:11) ===
+=== Menjalankan notebooks/09_transformasi.ipynb (23:17:47) ===
 [NbConvertApp] Converting notebook notebooks/09_transformasi.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
 [NbConvertApp] Writing 55028 bytes to notebooks/09_transformasi.ipynb
-=== Menjalankan notebooks/10_dataset_final.ipynb (23:55:14) ===
+=== Menjalankan notebooks/10_dataset_final.ipynb (23:17:51) ===
 [NbConvertApp] Converting notebook notebooks/10_dataset_final.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
-[NbConvertApp] Writing 50781 bytes to notebooks/10_dataset_final.ipynb
-=== Menjalankan notebooks/11_sqlite.ipynb (23:55:17) ===
+[NbConvertApp] Writing 51012 bytes to notebooks/10_dataset_final.ipynb
+=== Menjalankan notebooks/11_sqlite.ipynb (23:17:54) ===
 [NbConvertApp] Converting notebook notebooks/11_sqlite.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
 [NbConvertApp] Writing 76683 bytes to notebooks/11_sqlite.ipynb
-=== Menjalankan notebooks/12_nosql_json.ipynb (23:55:21) ===
+=== Menjalankan notebooks/12_nosql_json.ipynb (23:17:57) ===
 [NbConvertApp] Converting notebook notebooks/12_nosql_json.ipynb to notebook
 [IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
 [NbConvertApp] Writing 77939 bytes to notebooks/12_nosql_json.ipynb
 === Menjalankan uji (pytest) ===
-.............................                                            [100%]
-29 passed in 8.08s
-# selesai: 2026-12-20T23:55:32+08:00
+.............................F                                           [100%]
+=================================== FAILURES ===================================
+_______________________ test_verify_submission_uts_lulus _______________________
+
+    def test_verify_submission_uts_lulus():
+        """Skrip verifikasi UTS (butuh berkas data/ dan docs/ sudah di-git add)."""
+        r = subprocess.run([sys.executable, "scripts/verify_submission.py"], cwd=ROOT, capture_output=True, text=True)
+>       assert r.returncode == 0, r.stdout[-2500:]
+E       AssertionError: esudah = 192                                                sebelum 192, sesudah 192
+E         [LULUS     ] Merge: semua baris _merge == 'both' dan validate many_to_one                        status_merge {'both': 192, 'left_only': 0, 'right_only': 0}, validate many_to_one
+E         [LULUS     ] Merge: gabungan.csv berisi 192 baris dan duplicated().sum() == 0                    192 baris, 0 duplikat
+E         [LULUS     ] Merge: MD5 gabungan.csv cocok dengan gabungan_metadata.json                         
+E         [LULUS     ] Provenance: setiap baris punya URL, tanggal akses, lisensi, MD5                     9 baris; tidak lengkap: tidak ada
+E         [LULUS     ] Provenance: MD5 cocok dengan berkas di data/raw                                     tidak cocok/hilang: tidak ada
+E         [LULUS     ] Provenance: setiap berkas di data/raw (termasuk subfolder) tercatat                 belum tercatat: tidak ada
+E         [LULUS     ] Provenance: tanggal akses sama dengan catatan *.akses saat unduh                    berbeda: tidak ada
+E         [LULUS     ] Provenance: sumber utama memuat domain data.go.id dan tanggal 17 November 2026      url berisi data.go.id: True; tanggal_akses: 2026-11-17
+E         [LULUS     ] Provenance: MD5 berkas data.go.id cocok dengan provenance.csv                       berkas ada: True
+E         [LULUS     ] Berkas keluaran wajib tersedia                                                      hilang: tidak ada
+E         [LULUS     ] Tidak ada '[ISI SEBELUM KUMPUL]' yang tersisa                                       masih ada di: tidak ada
+E         [LULUS     ] Frasa bukti lisensi/ketentuan Open-Meteo ditemukan di halaman asli                  ada frasa 'TIDAK DITEMUKAN' di: tidak ada (periksa halaman secara manual)
+E         [LULUS     ] Bukti tangkapan layar metadata data.go.id tersedia                                  docs/bukti_metadata_data_go_id_2026-11-17.png ada
+E         [LULUS     ] .env tidak ter-track git                                                            
+E         [GAGAL     ] Semua keluaran sudah ter-track git (siap commit)                                    belum di-git add: ['docs/CHANGELOG_PROYEK.md']
+E         [LULUS     ] Output notebook memuat User-Agent dengan alamat @instiki.ac.id                      UTS-DAM-INSTIKI/1.0 (tugas kuliah Data Acquisition & Management; kontak: mahasiswa@instiki.ac.id)
+E         [LULUS     ] Tidak ada alamat email lain di repo (selain @instiki.ac.id dan noreply.github.com)  ditemukan di: tidak ada; dikecualikan (data/raw pihak ketiga): {'data/raw/open_meteo_ketentuan.html': ['…@open-meteo.com']}
+E         
+E         Ringkasan: 20 LULUS, 1 GAGAL, 0 PERINGATAN
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/local/bin/python3', 'scripts/verify_submission.py'], returncode=1, stdout="[LULUS     ] N...data/raw/open_meteo_ketentuan.html': ['…@open-meteo.com']}\n\nRingkasan: 20 LULUS, 1 GAGAL, 0 PERINGATAN\n", stderr='').returncode
+
+tests/test_pipeline.py:310: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_pipeline.py::test_verify_submission_uts_lulus - AssertionEr...
+1 failed, 29 passed in 8.72s
